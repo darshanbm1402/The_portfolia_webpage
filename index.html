@@ -1,0 +1,164 @@
+<html>
+    <head> <title>Flex Task</title></head>
+    <style>
+        h3{
+            color: blueviolet;
+            margin: 0px;
+        }
+        h1{
+            color: blue;
+        }
+#header{
+    background-color: rebeccapurple;
+    width: 100%;
+    height: 50px;
+    padding:5px;
+    margin:5px;
+    border: 2px solid palegoldenrod;
+    align-content: center;
+}
+#header ul{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: row;
+    justify-content: space-evenly;
+}
+#header a{
+    color:white;
+    text-decoration: none;
+    justify-content: space-evenly;
+}
+#footer{
+    background-color: black;
+    color: white;
+    align-content: center;
+    justify-content: center;
+    width:100%;
+    height: 50px;
+    text-align: center;
+    margin-bottom: 0px;
+    border: 2px solid palegoldenrod;
+    padding: 5px;
+    margin:5px;
+}
+
+.welcome{
+    border: 2px solid ghostwhite;
+    background-color: thistle;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    justify-content: space-evenly;
+    padding:5px;
+    margin:5px;
+}
+.welcome h1{
+    width:350px;
+    margin: 0px;
+}
+.welcome p{
+    width:350px;
+    margin: 0px;
+}
+.welcome img{
+    width: 350px;
+    height: 250px;
+}
+
+.main{
+    padding:5px;
+    border: 2px solid ghostwhite;
+    background-color: white;
+    padding: 5px;
+    margin:5px;
+    width:100%;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    align-content: space-evenly;
+    justify-content: space-evenly;
+
+}
+
+#content{
+    width: 250px;
+    margin: 5px;
+    padding: 2px;
+    background-color: honeydew;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: space-evenly;
+    justify-content: space-evenly;
+    overflow: hidden;
+}
+#content img{
+    width: 250px;
+    height: 200px;
+}
+#content p{
+    margin: 0px;
+}
+    </style>
+    <body>
+
+<header id="header">  <nav>
+    <ul type="none">
+   <li> <a href="#" > Home </a> </li> 
+    <li> <a href="#" > Projects </a> </li> 
+    <li> <a href="#" > About </a> </li> 
+    <li> <a href="#" > Contact </a>  </li> 
+</ul>
+</nav>
+</header>
+<div class="welcome">
+    <div>
+    <h1> Welcome To My Portfolia Webpage. </h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum laudantium rerum deleniti id. 
+        Totam nostrum atque aperiam nihil. Voluptatibus sed consectetur sequi eos recusandae sunt dolorum dolorem sint aliquam reprehenderit?
+    </p> </div>
+    <div><img src="download.png" alt="welcome" ></div>
+</div>
+
+<div class="main">
+
+<div id="content" >
+    <div> <img src="download1.png" alt="portfolia" > </div>
+   <div id="elems"> 
+    <h3> Portfolia Site </h3>
+    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos praesentium a, natus </p>  
+   </div>
+</div>
+
+<div id="content" >
+       <div><img src="download2.png" alt="layout" > </div> 
+    <div id="elems">
+        <h3> Bing Layout </h3>
+        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos praesentium a, natus </p> 
+    </div>
+</div>
+
+<div id="content" >
+       <div><img src="download3.png" alt="gallery" > </div> 
+    <div id="elems"> 
+        <h3> Gallery </h3>
+        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos praesentium a, natus </p>  
+    </div>
+</div>
+
+<div id="content" >
+        <div><img src="download4.png" alt="page" ></div>
+    <div id="elems">  
+        <h3> Landing Page </h3>
+        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos praesentium a, natus </p> 
+    </div>
+</div>
+
+</div>
+<footer id="footer">  ©️2025 My Creative Portfolia </footer>
+    </body>
+</html>
